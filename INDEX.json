@@ -1,0 +1,32 @@
+[
+ {
+  "file": "docs/clawx-site/llms.txt",
+  "sha256": "5123081525de8bbd520e3c22a545b3cedb6f38ade447c1abd4b15724f0c77163",
+  "bytes": 364800
+ },
+ {
+  "file": "docs/clawx-site/robots.txt",
+  "sha256": "1d1f06178dea952158dac03acd90992a5f3ffdb31b4204fce14b66053c2f4589",
+  "bytes": 64
+ },
+ {
+  "file": "docs/clawx-site/sitemap.xml",
+  "sha256": "d1fdaec590e89a89621774d80e87b386ab2d9d074d06ad8f07f220fb96180210",
+  "bytes": 19592
+ },
+ {
+  "file": "docs/clawx-site/.well-known/cain.json",
+  "sha256": "23e9ab47f813e9f86bc5fb37031ece0b8f9c3919c0f3ef8ec69817c9a1c65999",
+  "bytes": 16729
+ },
+ {
+  "file": "docs/clawx-site/.well-known/cain-evidence.json",
+  "sha256": "88005883bfe9c6e8f82e99b60891d20c6817d42a937688919b75a02f25a11199",
+  "bytes": 6055
+ },
+ {
+  "file": "docs/clawx-site/.well-known/cain-proto-vagi.json",
+  "sha256": "d4ca2f9cb80da135cbb959a49567082cb92a4ca5ace216a2ed22da8634d2873a",
+  "bytes": 3072
+ }
+]
